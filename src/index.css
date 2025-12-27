@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+.text-stroke-white{
+    -webkit-text-stroke: 2px white;
+    color: black;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none; 
+    scrollbar-width: none;  
+}
